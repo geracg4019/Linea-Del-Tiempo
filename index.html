@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Línea del tiempo: Historia de la Web</title>
+  <style>
+    :root{--bg:#f5f7fb;--card:#fff;--accent:#2b6cb0;--muted:#6b7280}
+    body{font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:#0f172a;margin:0;padding:24px}
+    .container{max-width:1000px;margin:0 auto}
+    h1{text-align:center;color:var(--accent)}
+    .timeline{position:relative;padding:40px 0}
+    .timeline::before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:4px;height:100%;background:linear-gradient(180deg,var(--accent),#94c0ff);border-radius:2px}
+    .event{position:relative;width:50%;padding:16px 24px;box-sizing:border-box}
+    .event:nth-child(odd){left:0;text-align:right}
+    .event:nth-child(even){left:50%}
+    .event .card{display:inline-block;background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(15,23,42,0.08);max-width:420px}
+    .event h3{margin:0 0 6px;font-size:18px;color:#0b2447}
+    .event time{display:block;font-size:13px;color:var(--muted);margin-bottom:8px}
+    .event p{margin:0;color:#111827}
+    .event .img-placeholder{width:120px;height:80px;background:#eef2ff;border:2px dashed #c7d2fe;border-radius:6px;display:inline-block;vertical-align:middle;margin-left:12px}
+    .event:nth-child(odd) .card{float:right}
+    .event::after{content:"";position:absolute;top:24px;right:-8px;width:16px;height:16px;background:var(--card);border:4px solid var(--accent);border-radius:50%;box-shadow:0 2px 6px rgba(11,36,71,0.12)}
+    .event:nth-child(even)::after{left:-8px;right:auto}
+    /* Responsive */
+    @media (max-width:800px){
+      .timeline::before{left:20px;transform:none}
+      .event{width:100%;padding-left:48px;padding-right:16px;margin-bottom:16px}
+      .event:nth-child(odd),.event:nth-child(even){left:0;text-align:left}
+      .event::after{left:12px}
+      .event .card{float:none;display:block}
+      .event .img-placeholder{margin-left:0;margin-top:8px}
+    }
+    footer{max-width:1000px;margin:24px auto;text-align:center;color:var(--muted);font-size:14px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Línea del tiempo — Historia de la Web</h1>
+    <p style="text-align:center;color:var(--muted)">20 eventos clave. Reemplaza los placeholders de imagen en la carpeta <code>images/</code> cuando quieras añadir las fotos.</p>
+
+    <section class="timeline">
+      <!-- Event 1 -->
+      <article class="event">
+        <div class="card">
+          <time>1969</time>
+          <h3>ARPANET — Primeros pasos de la red</h3>
+          <p>Se establece ARPANET, proyecto de investigación que conecta universidades y laboratorios en EE. UU.; precursor de Internet.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event1.jpg" title="Imagen del evento 1"></div>
+      </article>
+
+      <!-- Event 2 -->
+      <article class="event">
+        <div class="card">
+          <time>1971</time>
+          <h3>Correo electrónico (Email)</h3>
+          <p>Ray Tomlinson envía el primer correo electrónico entre computadoras en ARPANET, introduciendo el uso del símbolo @.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event2.jpg" title="Imagen del evento 2"></div>
+      </article>
+
+      <!-- Event 3 -->
+      <article class="event">
+        <div class="card">
+          <time>1983</time>
+          <h3>Nacimiento de TCP/IP como estandar</h3>
+          <p>TCP/IP se convierte en el conjunto de protocolos estándar de ARPANET, permitiendo una red de redes interoperable — la base de Internet.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event3.jpg" title="Imagen del evento 3"></div>
+      </article>
+
+      <!-- Event 4 -->
+      <article class="event">
+        <div class="card">
+          <time>1989</time>
+          <h3>Tim Berners-Lee propone la World Wide Web</h3>
+          <p>Tim Berners-Lee propone un sistema de gestión de información mediante hipervínculos en CERN, sentando las bases de la Web.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event4.jpg" title="Imagen del evento 4"></div>
+      </article>
+
+      <!-- Event 5 -->
+      <article class="event">
+        <div class="card">
+          <time>1990</time>
+          <h3>Primer servidor web y navegador</h3>
+          <p>Se crea el primer servidor web y el navegador/edidor WorldWideWeb (más tarde Nexus) por Berners-Lee.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event5.jpg" title="Imagen del evento 5"></div>
+      </article>
+
+      <!-- Event 6 -->
+      <article class="event">
+        <div class="card">
+          <time>1991</time>
+          <h3>La Web se abre al público</h3>
+          <p>Los primeros sitios y recursos de la Web se hacen públicos, permitiendo el acceso global a la información.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event6.jpg" title="Imagen del evento 6"></div>
+      </article>
+
+      <!-- Event 7 -->
+      <article class="event">
+        <div class="card">
+          <time>1993</time>
+          <h3>Mosaic — navegador popular</h3>
+          <p>Mosaic, con soporte gráfico y una interfaz accesible, populariza la Web entre usuarios no técnicos.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event7.jpg" title="Imagen del evento 7"></div>
+      </article>
+
+      <!-- Event 8 -->
+      <article class="event">
+        <div class="card">
+          <time>1994</time>
+          <h3>Nacimiento de Netscape y la era comercial</h3>
+          <p>Netscape Communications lanza Netscape Navigator; comienza la expansión comercial y la .com boom.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event8.jpg" title="Imagen del evento 8"></div>
+      </article>
+
+      <!-- Event 9 -->
+      <article class="event">
+        <div class="card">
+          <time>1994</time>
+          <h3>Primeros buscadores y directorios</h3>
+          <p>Aparecen servicios como Yahoo! (inicialmente un directorio curado), ayudando a encontrar contenido en la Web.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event9.jpg" title="Imagen del evento 9"></div>
+      </article>
+
+      <!-- Event 10 -->
+      <article class="event">
+        <div class="card">
+          <time>1995</time>
+          <h3>JavaScript y páginas dinámicas</h3>
+          <p>Brendan Eich crea JavaScript en Netscape; las páginas web se vuelven interactivas y dinámicas en el navegador.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event10.jpg" title="Imagen del evento 10"></div>
+      </article>
+
+      <!-- Event 11 -->
+      <article class="event">
+        <div class="card">
+          <time>1998</time>
+          <h3>Google cambia la búsqueda</h3>
+          <p>Google se funda y su algoritmo PageRank mejora significativamente la relevancia en búsquedas web.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event11.jpg" title="Imagen del evento 11"></div>
+      </article>
+
+      <!-- Event 12 -->
+      <article class="event">
+        <div class="card">
+          <time>1998</time>
+          <h3>HTML 4 y estándares emergentes</h3>
+          <p>Se consolidan estándares como HTML4 y CSS, impulsando interoperabilidad entre navegadores.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event12.jpg" title="Imagen del evento 12"></div>
+      </article>
+
+      <!-- Event 13 -->
+      <article class="event">
+        <div class="card">
+          <time>2001</time>
+          <h3>Wikipedia y contenido colaborativo</h3>
+          <p>Se lanza Wikipedia, demostrando el poder del contenido colaborativo en la Web.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event13.jpg" title="Imagen del evento 13"></div>
+      </article>
+
+      <!-- Event 14 -->
+      <article class="event">
+        <div class="card">
+          <time>2004</time>
+          <h3>Web 2.0 y redes sociales</h3>
+          <p>Aparecen plataformas centradas en usuarios y contenidos generados por éstos: redes sociales, blogs y servicios interactivos.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event14.jpg" title="Imagen del evento 14"></div>
+      </article>
+
+      <!-- Event 15 -->
+      <article class="event">
+        <div class="card">
+          <time>2005</time>
+          <h3>YouTube y la era del video web</h3>
+          <p>YouTube se lanza, facilitando la carga y difusión masiva de video en línea.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event15.jpg" title="Imagen del evento 15"></div>
+      </article>
+
+      <!-- Event 16 -->
+      <article class="event">
+        <div class="card">
+          <time>2007</time>
+          <h3>iPhone y la web móvil</h3>
+          <p>Apple presenta el iPhone; la navegación móvil y las aplicaciones transforman el acceso a la Web.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event16.jpg" title="Imagen del evento 16"></div>
+      </article>
+
+      <!-- Event 17 -->
+      <article class="event">
+        <div class="card">
+          <time>2008</time>
+          <h3>Chrome y rendimiento del navegador</h3>
+          <p>Google lanza Chrome, enfocado en rendimiento y simplicidad; impulsa el desarrollo moderno de navegadores.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event17.jpg" title="Imagen del evento 17"></div>
+      </article>
+
+      <!-- Event 18 -->
+      <article class="event">
+        <div class="card">
+          <time>2010</time>
+          <h3>HTML5 y APIs modernas</h3>
+          <p>HTML5 se consolida con APIs para audio, video, canvas y almacenamiento; facilita aplicaciones web ricas.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event18.jpg" title="Imagen del evento 18"></div>
+      </article>
+
+      <!-- Event 19 -->
+      <article class="event">
+        <div class="card">
+          <time>2014</time>
+          <h3>HTTPS y seguridad por defecto</h3>
+          <p>Crece la adopción de HTTPS y certificados gratuitos (Let's Encrypt), mejorando la privacidad y seguridad web.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event19.jpg" title="Imagen del evento 19"></div>
+      </article>
+
+      <!-- Event 20 -->
+      <article class="event">
+        <div class="card">
+          <time>2020+</time>
+          <h3>Web moderna: PWAs, privacidad y ML</h3>
+          <p>Las Progressive Web Apps, mejoras en privacidad, y la integración de ML/AI en clientes y servicios marcan la Web actual.</p>
+        </div>
+        <div class="img-placeholder" data-img="images/event20.jpg" title="Imagen del evento 20"></div>
+      </article>
+
+    </section>
+
+    <footer>
+      <small>Plantilla creada para mostrar eventos; reemplaza los placeholders con imágenes en <code>images/</code> y ajusta textos según prefieras.</small>
+    </footer>
+  </div>
+
+  <script>
+    // Pequeño script para mostrar rutas de imagen en el placeholder (no carga imágenes automáticamente)
+    document.querySelectorAll('.img-placeholder').forEach(function(el, idx){
+      var path = el.getAttribute('data-img');
+      el.innerHTML = '<div style="padding:6px;color:#1e293b;font-size:12px;text-align:center;">' + (path || 'images/event'+(idx+1)+'.jpg') + '</div>'
+    })
+  </script>
+</body>
+</html>
